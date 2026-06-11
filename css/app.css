@@ -1,0 +1,199 @@
+/*
+  ================================
+  СТИЛИ КАЛЬКУЛЯТОРА (calculator.html)
+  ================================
+*/
+
+.page-title {
+  text-align: center;
+  margin: 40px 0 10px;
+  color: var(--text-heading);
+}
+
+.page-subtitle {
+  text-align: center;
+  color: var(--text-muted);
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: var(--bg-card);
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: var(--shadow-card);
+  text-align: center;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  color: var(--text-muted);
+  font-size: 16px;
+}
+
+.card .amount {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.income { color: var(--color-income); }
+.expense { color: var(--color-expense); }
+.balance { color: var(--color-balance); }
+
+.balance.negative {
+  color: var(--color-balance-negative);
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.box {
+  background: var(--bg-card);
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: var(--shadow-card);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box h2 {
+  margin-top: 0;
+  color: var(--text-heading);
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border-input);
+  border-radius: 8px;
+  font-size: 15px;
+  background: var(--bg-input);
+  color: var(--text-main);
+  transition: background 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+/* Кнопки внутри форм калькулятора — на всю ширину */
+.box button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: var(--btn-primary);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.box button:hover {
+  background: var(--btn-primary-hover);
+}
+
+.delete-btn {
+  background: var(--color-expense);
+  padding: 8px 10px;
+  font-size: 13px;
+  width: auto;
+  margin: 0;
+}
+
+.delete-btn:hover {
+  filter: brightness(0.85);
+}
+
+.clear-btn {
+  background: var(--btn-secondary);
+  margin-top: 25px;
+}
+
+.clear-btn:hover {
+  background: var(--btn-secondary-hover);
+}
+
+.transactions {
+  margin-top: 25px;
+  margin-bottom: 40px;
+}
+
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--bg-transaction);
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  border-left: 5px solid var(--border-input);
+  transition: background 0.3s ease;
+}
+
+.transaction-item.income-border {
+  border-left-color: var(--color-income);
+}
+
+.transaction-item.expense-border {
+  border-left-color: var(--color-expense);
+}
+
+.transaction-info { flex: 1; }
+.transaction-title { font-weight: bold; }
+
+.transaction-category {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.progress-wrapper {
+  background: var(--bg-progress);
+  border-radius: 20px;
+  overflow: hidden;
+  height: 26px;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: var(--btn-primary);
+  color: white;
+  text-align: center;
+  line-height: 26px;
+  font-size: 13px;
+  transition: width 0.3s, background 0.3s ease;
+}
+
+.advice {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  background: var(--bg-advice);
+  color: var(--text-advice);
+  font-weight: bold;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+@media (max-width: 800px) {
+  .cards,
+  .main {
+    grid-template-columns: 1fr;
+  }
+}
